@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "region": "poltava",
+  "regionName": "Полтаваобленерго",
+  "date": "2026-12-19",
+  "updatedAt": "2026-12-19T18:00:00+02:00",
+  "sourceStatus": "ok",
+  "lastError": "",
+  "emergencyMode": {
+    "active": false,
+    "type": "NONE",
+    "message": ""
+  },
+  "queues": {
+    "1.1": [
+      {"start": "00:00", "end": "02:00", "state": "on"},
+      {"start": "02:00", "end": "06:00", "state": "off"},
+      {"start": "06:00", "end": "10:00", "state": "on"},
+      {"start": "10:00", "end": "14:00", "state": "off"},
+      {"start": "14:00", "end": "18:00", "state": "on"},
+      {"start": "18:00", "end": "22:00", "state": "off"},
+      {"start": "22:00", "end": "24:00", "state": "on"}
+    ],
+    "1.2": [
+      {"start": "00:00", "end": "03:00", "state": "on"},
+      {"start": "03:00", "end": "06:00", "state": "off"},
+      {"start": "06:00", "end": "11:00", "state": "on"},
+      {"start": "11:00", "end": "14:00", "state": "off"},
+      {"start": "14:00", "end": "19:00", "state": "on"},
+      {"start": "19:00", "end": "22:00", "state": "off"},
+      {"start": "22:00", "end": "24:00", "state": "on"}
+    ],
+    "2.1": [
+      {"start": "00:00", "end": "04:00", "state": "off"},
+      {"start": "04:00", "end": "08:00", "state": "on"},
+      {"start": "08:00", "end": "12:00", "state": "off"},
+      {"start": "12:00", "end": "16:00", "state": "on"},
+      {"start": "16:00", "end": "20:00", "state": "off"},
+      {"start": "20:00", "end": "24:00", "state": "on"}
+    ],
+    "2.2": [
+      {"start": "00:00", "end": "01:00", "state": "on"},
+      {"start": "01:00", "end": "04:00", "state": "off"},
+      {"start": "04:00", "end": "09:00", "state": "on"},
+      {"start": "09:00", "end": "12:00", "state": "off"},
+      {"start": "12:00", "end": "17:00", "state": "on"},
+      {"start": "17:00", "end": "20:00", "state": "off"},
+      {"start": "20:00", "end": "24:00", "state": "on"}
+    ],
+    "3.1": [
+      {"start": "00:00", "end": "04:00", "state": "on"},
+      {"start": "04:00", "end": "08:00", "state": "off"},
+      {"start": "08:00", "end": "12:00", "state": "on"},
+      {"start": "12:00", "end": "16:00", "state": "off"},
+      {"start": "16:00", "end": "20:00", "state": "on"},
+      {"start": "20:00", "end": "24:00", "state": "off"}
+    ],
+    "3.2": [
+      {"start": "00:00", "end": "05:00", "state": "on"},
+      {"start": "05:00", "end": "08:00", "state": "off"},
+      {"start": "08:00", "end": "13:00", "state": "on"},
+      {"start": "13:00", "end": "16:00", "state": "off"},
+      {"start": "16:00", "end": "21:00", "state": "on"},
+      {"start": "21:00", "end": "24:00", "state": "off"}
+    ],
+    "4.1": [
+      {"start": "00:00", "end": "02:00", "state": "off"},
+      {"start": "02:00", "end": "06:00", "state": "on"},
+      {"start": "06:00", "end": "10:00", "state": "off"},
+      {"start": "10:00", "end": "14:00", "state": "on"},
+      {"start": "14:00", "end": "18:00", "state": "off"},
+      {"start": "18:00", "end": "22:00", "state": "on"},
+      {"start": "22:00", "end": "24:00", "state": "off"}
+    ],
+    "4.2": [
+      {"start": "00:00", "end": "02:00", "state": "off"},
+      {"start": "02:00", "end": "07:00", "state": "on"},
+      {"start": "07:00", "end": "10:00", "state": "off"},
+      {"start": "10:00", "end": "15:00", "state": "on"},
+      {"start": "15:00", "end": "18:00", "state": "off"},
+      {"start": "18:00", "end": "23:00", "state": "on"},
+      {"start": "23:00", "end": "24:00", "state": "off"}
+    ],
+    "5.1": [
+      {"start": "00:00", "end": "03:00", "state": "on"},
+      {"start": "03:00", "end": "07:00", "state": "off"},
+      {"start": "07:00", "end": "11:00", "state": "on"},
+      {"start": "11:00", "end": "15:00", "state": "off"},
+      {"start": "15:00", "end": "19:00", "state": "on"},
+      {"start": "19:00", "end": "23:00", "state": "off"},
+      {"start": "23:00", "end": "24:00", "state": "on"}
+    ],
+    "5.2": [
+      {"start": "00:00", "end": "04:00", "state": "on"},
+      {"start": "04:00", "end": "07:00", "state": "off"},
+      {"start": "07:00", "end": "12:00", "state": "on"},
+      {"start": "12:00", "end": "15:00", "state": "off"},
+      {"start": "15:00", "end": "20:00", "state": "on"},
+      {"start": "20:00", "end": "23:00", "state": "off"},
+      {"start": "23:00", "end": "24:00", "state": "on"}
+    ],
+    "6.1": [
+      {"start": "00:00", "end": "03:00", "state": "off"},
+      {"start": "03:00", "end": "07:00", "state": "on"},
+      {"start": "07:00", "end": "11:00", "state": "off"},
+      {"start": "11:00", "end": "15:00", "state": "on"},
+      {"start": "15:00", "end": "19:00", "state": "off"},
+      {"start": "19:00", "end": "23:00", "state": "on"},
+      {"start": "23:00", "end": "24:00", "state": "off"}
+    ],
+    "6.2": [
+      {"start": "00:00", "end": "03:00", "state": "off"},
+      {"start": "03:00", "end": "08:00", "state": "on"},
+      {"start": "08:00", "end": "11:00", "state": "off"},
+      {"start": "11:00", "end": "16:00", "state": "on"},
+      {"start": "16:00", "end": "19:00", "state": "off"},
+      {"start": "19:00", "end": "24:00", "state": "on"}
+    ]
+  },
+  "cities": [
+    {
+      "name": "Полтава",
+      "streets": [
+        {
+          "name": "вул. Соборності",
+          "houses": [
+            {"number": "1", "queue": "1.1"},
+            {"number": "15", "queue": "1.2"},
+            {"number": "46", "queue": "2.1"}
+          ]
+        },
+        {
+          "name": "вул. Європейська",
+          "houses": [
+            {"number": "2", "queue": "2.2"},
+            {"number": "66", "queue": "3.1"},
+            {"number": "108", "queue": "3.2"}
+          ]
+        },
+        {
+          "name": "вул. Небесної Сотні",
+          "houses": [
+            {"number": "17", "queue": "4.1"},
+            {"number": "74", "queue": "4.2"}
+          ]
+        },
+        {
+          "name": "просп. Віталія Грицаєнка",
+          "houses": [
+            {"number": "10", "queue": "5.1"},
+            {"number": "22", "queue": "5.2"}
+          ]
+        },
+        {
+          "name": "вул. Івана Мазепи",
+          "houses": [
+            {"number": "26", "queue": "6.1"},
+            {"number": "45", "queue": "6.2"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Кременчук",
+      "streets": [
+        {
+          "name": "просп. Свободи",
+          "houses": [
+            {"number": "12", "queue": "1.1"},
+            {"number": "55", "queue": "2.2"}
+          ]
+        },
+        {
+          "name": "вул. Соборна",
+          "houses": [
+            {"number": "8", "queue": "3.1"},
+            {"number": "29", "queue": "4.1"}
+          ]
+        },
+        {
+          "name": "вул. Небесної Сотні",
+          "houses": [
+            {"number": "5", "queue": "5.2"},
+            {"number": "21", "queue": "6.1"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Лубни",
+      "streets": [
+        {
+          "name": "просп. Володимирський",
+          "houses": [
+            {"number": "10", "queue": "1.2"},
+            {"number": "42", "queue": "3.2"}
+          ]
+        },
+        {
+          "name": "вул. Ярослава Мудрого",
+          "houses": [
+            {"number": "14", "queue": "5.1"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Миргород",
+      "streets": [
+        {
+          "name": "вул. Гоголя",
+          "houses": [
+            {"number": "33", "queue": "2.1"},
+            {"number": "112", "queue": "4.2"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Горішні Плавні",
+      "streets": [
+        {
+          "name": "просп. Героїв Дніпра",
+          "houses": [
+            {"number": "18", "queue": "6.2"},
+            {"number": "54", "queue": "1.1"}
+          ]
+        }
+      ]
+    }
+  ]
+}

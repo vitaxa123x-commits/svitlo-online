@@ -1,0 +1,44 @@
+name: Update Schedule (Poltavaoblenergo)
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-schedule:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r scraper/requirements.txt
+
+      - name: Run schedule unit tests
+        run: python -m unittest discover -s scraper -p "test_*.py"
+
+      - name: Fetch and update schedule.json
+        env:
+          SVITLO_REGION: poltava
+        run: python scraper/update_schedule.py
+
+      - name: Commit and push updated schedule
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/schedule.json
+          if git diff --staged --quiet; then
+            echo "No schedule changes to commit."
+          else
+            git commit -m "chore: update schedule.json [skip ci]"
+            git push
+          fi
